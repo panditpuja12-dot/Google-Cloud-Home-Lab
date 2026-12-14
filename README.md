@@ -102,3 +102,43 @@ free -h
 ip addr
 
 These are common commands used by Cloud Support Engineers and System Administrators.
+
+
+========================
+Find your VM's External IP:
+
+Compute Engine
+VM Instances
+Copy External IP
+
+Open in browser:
+
+http://YOUR_EXTERNAL_IP
+
+You should see:
+
+Apache2 Ubuntu Default Page
+Support Scenario #1
+
+Pretend a customer says:
+
+"Website is unavailable."
+
+As an L1 Support Engineer, you would check:
+
+sudo systemctl status apache2
+
+If stopped:
+
+sudo systemctl start apache2
+
+Check:
+
+sudo systemctl status apache2
+Support Scenario #2
+
+Check Logs
+
+sudo journalctl -u apache2
+
+This is similar to reviewing logs and alarms in your Tait SMC role before escalation.
