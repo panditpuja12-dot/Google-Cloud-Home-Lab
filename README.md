@@ -200,3 +200,14 @@ This is interview-worthy experience
 You can now genuinely say:
 
 In my Google Cloud home lab, I created a custom VPC and subnet, deployed multiple Linux virtual machines, diagnosed VM-to-VM connectivity issues, identified a missing firewall rule, and restored communication by configuring the appropriate ingress rules.
+
+Add this to your CV
+
+Google Cloud Home Lab
+
+Created and managed Google Compute Engine virtual machines.
+Designed a custom VPC and subnet architecture.
+Configured ingress firewall rules for internal communication.
+Performed network connectivity testing using ICMP (ping).
+Troubleshot VM-to-VM communication issues and resolved firewall-related connectivity problems.
+Gained hands-on experience with cloud networking, Linux administration, and infrastructure troubleshooting.
