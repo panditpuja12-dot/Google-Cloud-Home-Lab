@@ -142,3 +142,61 @@ Check Logs
 sudo journalctl -u apache2
 
 This is similar to reviewing logs and alarms in your Tait SMC role before escalation.
+==================================
+What You Just Learned
+This is a real Cloud Support troubleshooting workflow:
+
+Verify source VM ✅
+Verify destination VM ✅
+Verify IP addressing ✅
+Verify subnet ✅
+Verify VPC ✅
+Check firewall rules 🔍
+Test connectivity again
+This is exactly the type of network diagnosis that comes up in Cloud Support Engineer interviews.
+
+After you create the firewall rule, tell me whether the ping starts working or whether you're still getting 100% packet loss.
+
+
+
+
+
+
+ping starts working
+Excellent work, Pooja! 🎉
+
+You just completed your first cloud networking troubleshooting exercise.
+
+What happened?
+Problem:
+
+VM3 could ping 8.8.8.8 ✅
+VM3 could not ping VM2 (10.10.1.3) ❌
+Investigation
+You verified:
+
+✅ VM2 and VM3 were running
+✅ Same VPC (support-lab-vpc)
+✅ Same subnet (support-subnet)
+✅ Correct internal IP addresses
+✅ Internet connectivity worked
+
+Then you discovered:
+
+🚨 Missing firewall rule for internal traffic
+
+Resolution
+You created an ingress firewall rule allowing:
+
+
+
+Source: 10.10.1.0/24
+Protocols: ICMP, TCP, UDP
+After that:
+
+✅ VM-to-VM communication worked
+
+This is interview-worthy experience
+You can now genuinely say:
+
+In my Google Cloud home lab, I created a custom VPC and subnet, deployed multiple Linux virtual machines, diagnosed VM-to-VM connectivity issues, identified a missing firewall rule, and restored communication by configuring the appropriate ingress rules.
